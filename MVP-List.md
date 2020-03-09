@@ -2,8 +2,8 @@
 
 Done, a Remember the Milk clone, allows you to create a task, make lists, list summaries,  search tasks, add location and subtasks.
 
-## 1. Hosting on Heroku (04/03/2018)
-## 2. New account creation, login, and guest/demo login (03/04/2018, 2 days)
+## 1. Hosting on Heroku (043/09/2029)
+## 2. Users can 
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in (creating tasks & lists)
@@ -20,5 +20,5 @@ Logged in users can 'like' chirps
 ## 6. Search Users (04/12/2018, 1 day)
 * Users can search for other users through text to see that user's profile
 
-##7. Production README (04/13/2018, 0.5 days)
+## 7. Production README (04/13/2018, 0.5 days)
  Pages 6

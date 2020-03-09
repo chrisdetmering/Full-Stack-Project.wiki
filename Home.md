@@ -1,8 +1,7 @@
 Welcome to Done wiki!
 
 
-# [Done Design Documents](https://github.com/chrisdetmering/Full-Stack-Project/wiki/Home/_edit) 
-
+# Done Design Documents
 
 * MVP list
 * Schema

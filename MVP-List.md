@@ -2,23 +2,23 @@
 
 Done, a Remember the Milk clone, allows you to create a task, make lists, list summaries,  search tasks, add location and subtasks.
 
-## 1. Hosting on Heroku (043/09/2029)
-## 2. Users can 
-* Users can sign up, sign in, log out
-* Users can use a demo login to try the site
-* Users can't use certain features without logging in (creating tasks & lists)
-## 3. Tasks (04/06/2018, 2 days)
-* Logged in users can create tasks
-* Users can view a list of tasks
-* Logged in users can edit existing tasks
-## 4. Likes (04/10/2018, 2 days)
-Logged in users can 'like' chirps
-* The like count is displayed for each chirp
-## 5. Dashboard and Profile (04/11/2018, 1 day)
-* Users have a private dashboard of other user's chirps
-* Users have a public profile of their own chirps
-## 6. Search Users (04/12/2018, 1 day)
-* Users can search for other users through text to see that user's profile
+## 1. Hosting on Heroku (3/09/2020)
 
-## 7. Production README (04/13/2018, 0.5 days)
+## 2. Users can make Tasks
+* Users can create tasks
+* Users can delete tasks
+* Users can see a list of tasks 
+
+## 3. Lists 
+* Users can make their own list of tasks 
+* Users can see a list summary 
+
+## 4. Dashboard and Profile 
+* Users have a private profile of their own tasks
+* Can view all the properties of the task 
+
+## 5. Search tasks 
+* Users can search their tasks for a specific task
+
+## 6. Production README 
  Pages 6

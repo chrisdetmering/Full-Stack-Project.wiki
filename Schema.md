@@ -5,7 +5,6 @@
 | ------------- | ------------- | ------------            |
 | id            | integer       |  not null               |
 | title         | string        |  not null               |
-| body          | string        |  not null               |
 | done          | boolean       |  not null               |
 | user_id       | integer       |  not null, indexed      |
 | list_id       | integer       |  indexed                |

@@ -1,4 +1,4 @@
-Welcome to Done wiki!
+Welcome to the Done wiki!
 
 
 # Done Design Documents

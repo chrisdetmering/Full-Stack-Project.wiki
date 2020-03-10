@@ -15,7 +15,7 @@
 | created_at    | datetime      | not null                |
 | updated_at    | datetime      | not null                |
 
-## users
+## Users
 
 | column_name   | data type     | details                 |
 | ------------- | ------------- | ------------            |

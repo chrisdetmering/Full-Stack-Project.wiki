@@ -11,7 +11,6 @@
 | list_id       | integer       |  indexed                |
 | due           | date          |                         |
 | estimate      | Bigint        |                         |
-| location_id   | integer       |  indexed                |
 | created_at    | datetime      | not null                |
 | updated_at    | datetime      | not null                |
 

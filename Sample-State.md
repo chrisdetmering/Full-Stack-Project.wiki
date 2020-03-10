@@ -1,1 +1,6 @@
-Sample State goes here
+`state = { 
+   todos: { 
+      1: { id: 1,  }
+    }
+
+ }`

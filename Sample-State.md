@@ -1,8 +1,8 @@
-```JavaScipt
-state = { 
-   todos: { 
-      1: { id: 1,  }
+```javascipt
+  state = { 
+    todos: { 
+     1: { id: 1,  }
     }
 
- }
+  }
 ```

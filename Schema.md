@@ -1,5 +1,5 @@
 
-## Tasks
+## Todos
 
 | column_name   | data type     | details                 |
 | ------------- | ------------- | ------------            |

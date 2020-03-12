@@ -36,5 +36,12 @@
          name: 'work' 
      }
     } 
+    session: { 
+      currentUser: { 
+            id: 1, 
+            name: 'Chris Detmering'
+      }, 
+      errors: []
+    }
  }
 ```

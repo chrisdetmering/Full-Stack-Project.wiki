@@ -37,10 +37,7 @@
      }
     } 
     session: { 
-      currentUser: { 
-            id: 1, 
-            name: 'Chris Detmering'
-      }, 
+      currentUser: null, 
       errors: []
     }
  }

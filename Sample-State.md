@@ -35,10 +35,6 @@
          user_id: 1, 
          name: 'work' 
      }
-    } 
-    session: { 
-      currentUser: null, 
-      errors: []
     }
  }
 ```

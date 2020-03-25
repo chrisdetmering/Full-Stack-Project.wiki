@@ -13,7 +13,6 @@
 ### Api
 
 **Users**
-* /api/users/:id/, #create, POST
 * /api/users/:id/, #show, GET, ?
 * **/api/users/:id/, #create, POST**
 * /api/users/:id/, #update, PATCH/PUT, ?

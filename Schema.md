@@ -41,3 +41,8 @@
 | body          | string        |  not null               |
 | created_at    | datetime      |  not null               |
 | updated_at    | datetime      |  not null               |
+
+##BONUS
+## Subtodos ?
+| column_name   | data type     | details                 |
+| ------------- | ------------- | ------------            |

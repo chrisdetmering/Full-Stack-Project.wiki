@@ -24,13 +24,13 @@
 | column_name   | data type     | details                 |
 | ------------- | ------------- | ------------            |
 | id            | integer       |  not null               |
+| user_id       | integer       |  not null, indexed      |
 | title         | string        |  not null               |
 | done          | boolean       |  not null               |
-| user_id       | integer       |  not null, indexed      |
 | due           | date          |                         |
 | priority      | string        |                         |
-| created_at    | datetime      | not null                |
-| updated_at    | datetime      | not null                |
+| created_at    | datetime      |  not null               |
+| updated_at    | datetime      |  not null               |
 
 
 ## Comments
@@ -38,6 +38,6 @@
 | ------------- | ------------- | ------------            |
 | id            | integer       |  not null               |
 | todo_id       | integer       |  not null               |
-| Body          | string        |  not null               |
+| body          | string        |  not null               |
 | created_at    | datetime      |  not null               |
 | updated_at    | datetime      |  not null               |

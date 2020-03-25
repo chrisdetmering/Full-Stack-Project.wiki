@@ -1,20 +1,4 @@
-
-## Todos
-
-| column_name   | data type     | details                 |
-| ------------- | ------------- | ------------            |
-| id            | integer       |  not null               |
-| title         | string        |  not null               |
-| done          | boolean       |  not null               |
-| user_id       | integer       |  not null, indexed      |
-| list_id       | integer       |  indexed                |
-| due           | date          |                         |
-| estimate      | Bigint        |                         |
-| created_at    | datetime      | not null                |
-| updated_at    | datetime      | not null                |
-
 ## Users
-
 | column_name   | data type     | details                 |
 | ------------- | ------------- | ------------            |
 | id            | integer       |  not null               |
@@ -26,32 +10,34 @@
 | updated_at    | datetime      | not null                |
 
 
-## Location
-
+## Projects 
 | column_name   | data type     | details                 |
 | ------------- | ------------- | ------------            |
 | id            | integer       |  not null               |
-| user_id       | integer       |  not null               |
-| name          | string        |  not null               |
-| address       | text          |  not null               |
+| title         | string        |  not null               |
+| user_id       | integer       |  not null, indexed      |
 | created_at    | datetime      |  not null               |
 | updated_at    | datetime      |  not null               |
 
-## Lists
 
+## Todos
 | column_name   | data type     | details                 |
 | ------------- | ------------- | ------------            |
 | id            | integer       |  not null               |
-| user_id       | integer       |  not null               |
-| name          | string        |  not null               |
-| created_at    | datetime      |  not null               |
-| updated_at    | datetime      |  not null               |
+| title         | string        |  not null               |
+| done          | boolean       |  not null               |
+| user_id       | integer       |  not null, indexed      |
+| due           | date          |                         |
+| priority      | string        |                         |
+| created_at    | datetime      | not null                |
+| updated_at    | datetime      | not null                |
 
-## Tags
 
+## Comments
 | column_name   | data type     | details                 |
 | ------------- | ------------- | ------------            |
 | id            | integer       |  not null               |
-| name          | string        |  not null               |
+| todo_id       | integer       |  not null               |
+| Body          | string        |  not null               |
 | created_at    | datetime      |  not null               |
 | updated_at    | datetime      |  not null               |

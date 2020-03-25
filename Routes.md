@@ -14,10 +14,10 @@
 
 **Users**
 * /api/users/:id/, #create, POST
-* /api/users/:user_id/, #show, GET, ?
-* **/api/users/:user_id/, #create, POST**
-* /api/users/:user_id/, #update, PATCH/PUT, ?
-* /api/users/:user_id/, #destroy, DELETE, ?
+* /api/users/:id/, #show, GET, ?
+* **/api/users/:id/, #create, POST**
+* /api/users/:id/, #update, PATCH/PUT, ?
+* /api/users/:id/, #destroy, DELETE, ?
 
 **Projects**
 * **/api/projects/:id/, #create, POST**

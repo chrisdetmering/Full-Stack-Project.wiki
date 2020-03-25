@@ -42,7 +42,7 @@
 | created_at    | datetime      |  not null               |
 | updated_at    | datetime      |  not null               |
 
-##BONUS
-## Subtodos ?
+
+## BONUS: Subtodos 
 | column_name   | data type     | details                 |
 | ------------- | ------------- | ------------            |

@@ -28,5 +28,11 @@
 * /api/todos/:id/, #update, PATCH/PUT, ?
 * /api/todos/:id/, #destroy, DELETE, ?
 
+**Comments**
+* **/api/comments/:id/, #create, POST**
+* /api/todos/:id/, #update, PATCH/PUT, ?
+* /api/todos/:id/, #destroy, DELETE, ?
 
 ## Frontend 
+
+Finish front end routes 
